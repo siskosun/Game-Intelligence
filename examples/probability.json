@@ -1,0 +1,10 @@
+{
+  "outcomes": [
+    {"name": "普通", "weight": 9, "value": 2},
+    {"name": "稀有", "weight": 1, "value": 4}
+  ],
+  "trials": 10000,
+  "seed": 42,
+  "event": "稀有",
+  "expected_probability": 0.1
+}

@@ -1,0 +1,267 @@
+{
+  "schema_version": "game-intelligence.release-validation/1",
+  "version": "0.1.0",
+  "date": "2026-11-27",
+  "environment": {
+    "platform": "Linux x86_64",
+    "python": "3.12.14",
+    "chromium": "158.0.8127.0",
+    "ffmpeg": "7.1.5"
+  },
+  "unit_and_integration": {
+    "started_at": "2026-11-27T13:52:43.040764+00:00",
+    "duration_seconds": 9.662,
+    "tests_run": 90,
+    "passed": 90,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "skip_reasons": [],
+    "modules": {
+      "test_adapters": 19,
+      "test_asset_export": 3,
+      "test_backup": 8,
+      "test_core": 20,
+      "test_experiments": 9,
+      "test_inference": 3,
+      "test_reports_models_cli": 8,
+      "test_review": 14,
+      "test_server": 5,
+      "test_workflow": 1
+    },
+    "successful": true,
+    "actual_browser_enabled": true
+  },
+  "engineering_benchmark": {
+    "schema_version": "game-intelligence.benchmark/1",
+    "suite": "original-engineering-acceptance-v1",
+    "run_at": "2026-11-27T13:52:42.999969+00:00",
+    "total": 9,
+    "passed": 9,
+    "cases": [
+      {
+        "name": "声明状态机边界重放",
+        "passed": true,
+        "elapsed_ms": 0.1
+      },
+      {
+        "name": "概率模型解析期望",
+        "passed": true,
+        "elapsed_ms": 1.158
+      },
+      {
+        "name": "固定种子可重现",
+        "passed": true,
+        "elapsed_ms": 2.243
+      },
+      {
+        "name": "经济模型余额守恒",
+        "passed": true,
+        "elapsed_ms": 0.602
+      },
+      {
+        "name": "主动实验优先选择区分预测",
+        "passed": true,
+        "elapsed_ms": 0.001
+      },
+      {
+        "name": "仿真不冒充目标观察",
+        "passed": true,
+        "elapsed_ms": 0.001
+      },
+      {
+        "name": "证据完整性",
+        "passed": true,
+        "elapsed_ms": 0.579
+      },
+      {
+        "name": "导出HTML不执行用户内容",
+        "passed": true,
+        "elapsed_ms": 0.84
+      },
+      {
+        "name": "跨项目引用拒绝",
+        "passed": true,
+        "elapsed_ms": 0.22
+      }
+    ],
+    "limitations": [
+      "原创工程验收用例，不是商业游戏分析准确率评测。",
+      "未比较不同模型或第三方工具，不能据此宣称行业第一。",
+      "浏览器、设备和外部模型的实测由单独集成测试记录。"
+    ]
+  },
+  "web_ui": {
+    "status": "passed",
+    "page_errors": [],
+    "mobile_horizontal_overflow": false,
+    "checked": [
+      "first-run demo",
+      "seven views",
+      "project creation and switching",
+      "evidence note",
+      "file import with observation kind",
+      "original bytes download",
+      "safe image preview",
+      "mechanism and hypothesis",
+      "direct observation experiment",
+      "model unavailable state",
+      "static adapter",
+      "real browser adapter",
+      "integrity",
+      "knowledge search",
+      "five exports",
+      "project target lock",
+      "desktop and mobile layout",
+      "mobile navigation close",
+      "native dialog focus and Escape"
+    ]
+  },
+  "clean_install": {
+    "status": "passed",
+    "wheel": "game_intelligence-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "0e7f4972da9bad6aab2a327937c9108d4474399747a2a9f6a39000fe7c06e30e",
+    "entry_points": {
+      "gi": "0.1.0",
+      "game-intelligence": "0.1.0",
+      "module": "0.1.0"
+    },
+    "optional_python_dependencies": {
+      "playwright": false,
+      "airtest": false,
+      "UnityPy": false
+    },
+    "core": "ready",
+    "demo": {
+      "evidence": 5,
+      "mechanisms": 1,
+      "hypotheses": 2,
+      "experiments": 3,
+      "integrity_ok": true
+    },
+    "benchmark": {
+      "passed": 9,
+      "total": 9
+    },
+    "exports": [
+      {
+        "format": "json",
+        "bytes": 38354,
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "format": "markdown",
+        "bytes": 11754,
+        "content_type": "text/markdown; charset=utf-8"
+      },
+      {
+        "format": "html",
+        "bytes": 29633,
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "format": "handoff",
+        "bytes": 14582,
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "format": "assets_csv",
+        "bytes": 140,
+        "content_type": "text/csv; charset=utf-8"
+      }
+    ],
+    "packaged": [
+      {
+        "path": "web/index.html",
+        "bytes": 2981,
+        "sha256": "1ca100d735395beae0d4ef2f4a8040ca781c7614f4962198c1e63ab0a9d63b44"
+      },
+      {
+        "path": "web/styles.css",
+        "bytes": 32349,
+        "sha256": "e82736857d22b4504bf4bbf14f89a5ccc2f3c612a982c9a30a08e9d2838c5af1"
+      },
+      {
+        "path": "web/app.js",
+        "bytes": 75125,
+        "sha256": "e086ef7cfa9c6f4fcae07db4fda4e6b0ae4cce80023937d2d8e5695b82980a68"
+      },
+      {
+        "path": "web/fixture/index.html",
+        "bytes": 1254,
+        "sha256": "7c22d56814082ca010f97d969497e2e7a2e8b82faa4d76f8c47183da8a756cb4"
+      },
+      {
+        "path": "web/fixture/game.css",
+        "bytes": 1790,
+        "sha256": "388877f22998cb367b52012dd718ccfbbda99a48849ba7b26b232aeaa7399a5e"
+      },
+      {
+        "path": "web/fixture/game.js",
+        "bytes": 1735,
+        "sha256": "2f194e3367ed22e913049c492448b91c88ebb5289314f36410b620b5722f9e1a"
+      }
+    ],
+    "http": [
+      {
+        "path": "/",
+        "status": 200,
+        "bytes": 2981
+      },
+      {
+        "path": "/app.js",
+        "status": 200,
+        "bytes": 75125
+      },
+      {
+        "path": "/styles.css",
+        "status": 200,
+        "bytes": 32349
+      },
+      {
+        "path": "/fixture/index.html",
+        "status": 200,
+        "bytes": 1254
+      },
+      {
+        "path": "/fixture/game.js",
+        "status": 200,
+        "bytes": 1735
+      },
+      {
+        "path": "/fixture/game.css",
+        "status": 200,
+        "bytes": 1790
+      },
+      {
+        "path": "/api/health",
+        "status": 200,
+        "bytes": 305
+      },
+      {
+        "path": "/api/projects",
+        "status": 200,
+        "bytes": 719
+      }
+    ]
+  },
+  "commands": {
+    "tests": "GI_RUN_BROWSER_TESTS=1 python -m unittest discover -s tests -v",
+    "benchmark": "python -m game_intelligence benchmark",
+    "web_ui": "GI_RUN_BROWSER_TESTS=1 python scripts/verify_ui.py",
+    "clean_install": "python scripts/verify_install.py --wheel-dir dist"
+  },
+  "execution_notes": [
+    "Actual Chromium selected with GI_CHROMIUM_PATH for this environment.",
+    "The model transport tests use actual local HTTP with synthetic responses; no external model quality claim.",
+    "Wheel hash describes this verified build; ZIP timestamps can differ on a rebuild."
+  ],
+  "not_verified": [
+    "external model endpoints and model analysis quality",
+    "physical Android device",
+    "real Unity asset sample",
+    "upstream REA runtime",
+    "commercial game generalization",
+    "Windows/macOS and Python 3.10/3.11 execution matrix"
+  ]
+}

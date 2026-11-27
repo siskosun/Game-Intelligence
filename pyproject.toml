@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-intelligence"
+version = "0.1.0"
+description = "Evidence-backed game research, mechanism experiments and local workbench"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Game Intelligence contributors"}]
+keywords = ["game-research", "evidence", "playtesting", "game-design"]
+dependencies = []
+
+[project.optional-dependencies]
+browser = ["playwright>=1.49,<2"]
+android = ["airtest>=1.3,<2"]
+unity = ["UnityPy>=1.20,<2"]
+
+[project.scripts]
+game-intelligence = "game_intelligence.cli:main"
+gi = "game_intelligence.cli:main"
+
+[project.urls]
+Repository = "https://github.com/siskosun/Game-Intelligence"
+
+[tool.setuptools.packages.find]
+include = ["game_intelligence*"]
+
+[tool.setuptools.package-data]
+game_intelligence = ["web/*.html", "web/*.css", "web/*.js", "web/fixture/*.html", "web/fixture/*.css", "web/fixture/*.js"]

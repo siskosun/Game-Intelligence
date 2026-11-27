@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:8765/fixture/index.html",
+  "actions": [
+    {"type": "click", "selector": "#charge"},
+    {"type": "expect_text", "selector": "#state-label", "expected": "已充能"},
+    {"type": "click", "selector": "#wait"},
+    {"type": "expect_text", "selector": "#state-label", "expected": "未充能"},
+    {"type": "click", "selector": "#activate"},
+    {"type": "expect_text", "selector": "#state-label", "expected": "未充能"},
+    {"type": "observe", "selector": "#state-json"}
+  ]
+}

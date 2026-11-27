@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.game-intelligence/
+*.sqlite*
+outputs/
+test-results/
+node_modules/
+.env
+*.log

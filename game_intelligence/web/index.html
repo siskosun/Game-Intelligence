@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Game Intelligence：本地游戏研究工作台。管理证据、建立机制假设、运行验证实验并导出研究。">
+  <title>Game Intelligence · 游戏研究工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="工作区导航">
+      <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="关闭导航">×</button>
+      <a class="brand" href="#overview" aria-label="Game Intelligence 首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span><strong>Game Intelligence</strong><small>游戏研究工作台</small></span>
+      </a>
+      <div class="project-switcher">
+        <label for="project-select">当前研究</label>
+        <select id="project-select" aria-label="切换研究项目"><option value="">还没有研究项目</option></select>
+      </div>
+      <nav id="navigation" aria-label="功能导航"></nav>
+      <div class="sidebar-footer">
+        <div class="local-card"><span class="local-icon" aria-hidden="true"></span><div><strong>本地工作区</strong><p>资料与研究结果保存在本机</p></div></div>
+        <a class="source-link" href="https://github.com/siskosun/Game-Intelligence" target="_blank" rel="noopener noreferrer">项目文档 <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-left"><button class="icon-button mobile-menu" id="menu-toggle" type="button" aria-label="展开导航" aria-controls="sidebar" aria-expanded="false">☰</button><span class="breadcrumb">工作区</span><span class="breadcrumb-separator" aria-hidden="true">/</span><span id="breadcrumb-title">研究概览</span></div>
+        <div class="topbar-actions"><span class="connection" id="connection-status"><span class="connection-dot"></span>连接中</span><button class="button primary small" id="new-project" type="button">＋ 新建研究</button></div>
+      </header>
+      <main id="main" tabindex="-1"><div class="initial-loading" role="status">正在打开工作区…</div></main>
+      <footer class="workspace-footer"><span>GAME INTELLIGENCE</span><span>让每一个判断，都能找到依据。</span></footer>
+    </div>
+  </div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+  <noscript><div class="noscript-warning">此工作台需要启用 JavaScript。也可以使用命令行完成研究与导出。</div></noscript>
+</body>
+</html>

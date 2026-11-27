@@ -1,0 +1,11 @@
+{
+  "starting_balance": 100,
+  "income_per_step": 10,
+  "spend_per_step": 12,
+  "steps": 30,
+  "runs": 100,
+  "seed": 42,
+  "income_probability": 1,
+  "floor_at_zero": true,
+  "expected_final_balance": 40
+}
